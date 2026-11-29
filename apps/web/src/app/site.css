@@ -361,7 +361,6 @@ hr { border: 0; margin: 0; }
    Rooms
    ========================================================================== */
 .rooms { padding: clamp(2.5rem, 5vw, 4.5rem) 0 var(--section); }
-.rooms .proto-note { max-width: var(--maxw); margin: 1.6rem auto 0; padding: 0 var(--gutter); }
 .rooms__grid {
   display: grid; gap: 12px; grid-template-columns: repeat(7, minmax(0, 1fr));
   max-width: var(--maxw); margin: 0 auto; padding: 0 calc(var(--gutter) * 0.5);
