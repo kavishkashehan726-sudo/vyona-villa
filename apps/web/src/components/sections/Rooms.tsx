@@ -52,7 +52,6 @@ export function Rooms({ rooms }: { rooms: RoomData[] }) {
         </Link>
       </div>
       <RoomCards rooms={rooms} />
-      <p className="proto-note">Room-to-photo pairings are placeholders for the client to confirm.</p>
     </section>
   );
 }

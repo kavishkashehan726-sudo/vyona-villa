@@ -107,7 +107,6 @@ export function RoomDialog({ rooms }: { rooms: RoomData[] }) {
                 Room details <Icon name="arrow" className="i" />
               </Link>
             </div>
-            <p className="proto-note">Room photos are placeholders until the client confirms them.</p>
           </div>
         </>
       )}

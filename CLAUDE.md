@@ -394,6 +394,8 @@ elements, pointed-oval seed logo.
   (water), 3 Vayu (air), 4 Agni (fire), 5 Soma (moon), 6 Surya (sun), 7 Tara (star). **Vyoma is
   dropped.** Two 26 m² studios at $95 and five king rooms at $50–$75. Room cards read
   `[icon] DHARA` with the room number under the name (client, Oct 2026: no element word there);
+  the room photos are the client's own, so the "placeholders" notes under the cards and in the
+  dialog are gone;
   the dialog's and booking confirm's eyebrow is the bare element ("Earth"), the dialog title
   `1 - DHARA`. Tara's keywords are missing; its cover keeps the key `room-vyoma`.
 - Hero: "Your home on the South Coast. *Naturally.*" ("Naturally." italic bronze), sub-heading
